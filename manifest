@@ -1,0 +1,1 @@
+(gem terminal 4 x86_64 (bootstrap 1) (quartz.io 1) (quartz.terminal 1) (quartz.document 1) (input read) (output write))
